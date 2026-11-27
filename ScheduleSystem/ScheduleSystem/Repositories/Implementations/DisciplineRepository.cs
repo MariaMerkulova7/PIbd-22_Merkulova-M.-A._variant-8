@@ -47,7 +47,7 @@ namespace ScheduleSystem.Repositories.Implementations
 
         public IEnumerable<Discipline> ReadDisciplines()
         {
-            try { return _context.Disciplines.ToList(); }
+            try { return _context.Disciplines.AsNoTracking().ToList(); }
             catch (Exception ex) { _logger.LogError(ex, "Ошибка при чтении списка дисциплин"); throw; }
         }
 

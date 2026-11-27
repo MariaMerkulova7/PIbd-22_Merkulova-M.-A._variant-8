@@ -1,4 +1,6 @@
-﻿using System;
+﻿using ScheduleSystem.Repositories;
+using ScheduleSystem.Repositories.Implementations;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,7 +9,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ScheduleSystem.Repositories;
 using Unity;
 
 namespace ScheduleSystem.Forms
@@ -66,8 +67,14 @@ namespace ScheduleSystem.Forms
             catch (Exception ex) { MessageBox.Show(ex.Message, "Ошибка при удалении", MessageBoxButtons.OK, MessageBoxIcon.Error); }
         }
 
-        private void LoadList() => dataGridViewData.DataSource = _disciplineRepository.ReadDisciplines();
+        private void LoadList()
+        {
+            // 1. Сбрасываем привязку (это заставит таблицу полностью очиститься)
+            dataGridViewData.DataSource = null;
 
+            // 2. Привязываем новые данные
+            dataGridViewData.DataSource = _disciplineRepository.ReadDisciplines();
+        }
         private bool TryGetIdentifierFromSelectedRow(out int id)
         {
             id = 0;

@@ -47,7 +47,7 @@ namespace ScheduleSystem.Repositories.Implementations
 
         public IEnumerable<Teacher> ReadTeachers()
         {
-            try { return _context.Teachers.ToList(); }
+            try { return _context.Teachers.AsNoTracking().ToList(); }
             catch (Exception ex) { _logger.LogError(ex, "Ошибка при чтении списка преподавателей"); throw; }
         }
 

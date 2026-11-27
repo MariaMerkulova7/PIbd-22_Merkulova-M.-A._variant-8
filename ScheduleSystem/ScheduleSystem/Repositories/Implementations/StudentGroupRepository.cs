@@ -47,7 +47,7 @@ namespace ScheduleSystem.Repositories.Implementations
 
         public IEnumerable<StudentGroup> ReadStudentGroups()
         {
-            try { return _context.StudentGroups.ToList(); }
+            try { return _context.StudentGroups.AsNoTracking().ToList(); }
             catch (Exception ex) { _logger.LogError(ex, "Ошибка при чтении списка групп"); throw; }
         }
 

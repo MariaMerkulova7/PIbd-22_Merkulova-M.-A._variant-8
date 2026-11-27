@@ -99,7 +99,7 @@ namespace ScheduleSystem.Repositories.Implementations
             _logger.LogDebug("Загрузка списка связей");
             try
             {
-                return _context.TeacherDisciplines.ToList();
+                return _context.TeacherDisciplines.AsNoTracking().ToList();
             }
             catch (Exception ex)
             {

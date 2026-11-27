@@ -92,7 +92,14 @@ namespace ScheduleSystem.Forms
             }
         }
 
-        private void LoadList() => dataGridViewData.DataSource = _audienceRepository.ReadAudiences();
+        private void LoadList()
+        {
+            // 1. Сбрасываем привязку (это заставит таблицу полностью очиститься)
+            dataGridViewData.DataSource = null;
+
+            // 2. Привязываем новые данные
+            dataGridViewData.DataSource = _audienceRepository.ReadAudiences();
+        }
 
         private bool TryGetIdentifierFromSelectedRow(out int id)
         {

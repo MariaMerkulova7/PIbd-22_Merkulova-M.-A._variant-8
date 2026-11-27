@@ -71,7 +71,7 @@ namespace ScheduleSystem.Repositories.Implementations
             _logger.LogDebug("Загрузка списка аудиторий");
             try
             {
-                return _context.Audiences.ToList();
+                return _context.Audiences.AsNoTracking().ToList();
             }
             catch (Exception ex)
             {
