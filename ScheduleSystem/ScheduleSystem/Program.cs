@@ -4,6 +4,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using ScheduleSystem.Data;
 using ScheduleSystem.Forms;
+using ScheduleSystem.Reports;
 using ScheduleSystem.Repositories;
 using ScheduleSystem.Repositories.Implementations;
 using Serilog;
@@ -107,6 +108,8 @@ namespace ScheduleSystem
             container.RegisterType<FormCurriculums>();
             container.RegisterType<FormLesson>();
             container.RegisterType<FormLessons>();
+            container.RegisterType<DocReport>();
+            container.RegisterType<FormDirectoryReport>();
 
             return container;
         }
