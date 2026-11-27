@@ -39,6 +39,7 @@
             связьToolStripMenuItem = new ToolStripMenuItem();
             расписаниеЗанятийToolStripMenuItem = new ToolStripMenuItem();
             отчётыToolStripMenuItem1 = new ToolStripMenuItem();
+            справочникиWordToolStripMenuItem = new ToolStripMenuItem();
             справочникиToolStripMenuItem = new ToolStripMenuItem();
             аудиторииToolStripMenuItem = new ToolStripMenuItem();
             группыToolStripMenuItem = new ToolStripMenuItem();
@@ -46,7 +47,7 @@
             группыСтудентовToolStripMenuItem = new ToolStripMenuItem();
             операцииToolStripMenuItem = new ToolStripMenuItem();
             отчётыToolStripMenuItem = new ToolStripMenuItem();
-            справочникиWordToolStripMenuItem = new ToolStripMenuItem();
+            нагрузкаПоДисциплинамExcelToolStripMenuItem = new ToolStripMenuItem();
             mainMenuStrip.SuspendLayout();
             SuspendLayout();
             // 
@@ -123,10 +124,17 @@
             // 
             // отчётыToolStripMenuItem1
             // 
-            отчётыToolStripMenuItem1.DropDownItems.AddRange(new ToolStripItem[] { справочникиWordToolStripMenuItem });
+            отчётыToolStripMenuItem1.DropDownItems.AddRange(new ToolStripItem[] { справочникиWordToolStripMenuItem, нагрузкаПоДисциплинамExcelToolStripMenuItem });
             отчётыToolStripMenuItem1.Name = "отчётыToolStripMenuItem1";
             отчётыToolStripMenuItem1.Size = new Size(60, 20);
             отчётыToolStripMenuItem1.Text = "Отчёты";
+            // 
+            // справочникиWordToolStripMenuItem
+            // 
+            справочникиWordToolStripMenuItem.Name = "справочникиWordToolStripMenuItem";
+            справочникиWordToolStripMenuItem.Size = new Size(258, 22);
+            справочникиWordToolStripMenuItem.Text = "Справочники (Word)";
+            справочникиWordToolStripMenuItem.Click += справочникиWordToolStripMenuItem_Click;
             // 
             // справочникиToolStripMenuItem
             // 
@@ -163,12 +171,12 @@
             отчётыToolStripMenuItem.Name = "отчётыToolStripMenuItem";
             отчётыToolStripMenuItem.Size = new Size(32, 19);
             // 
-            // справочникиWordToolStripMenuItem
+            // нагрузкаПоДисциплинамExcelToolStripMenuItem
             // 
-            справочникиWordToolStripMenuItem.Name = "справочникиWordToolStripMenuItem";
-            справочникиWordToolStripMenuItem.Size = new Size(189, 22);
-            справочникиWordToolStripMenuItem.Text = "Справочники (Word)";
-            справочникиWordToolStripMenuItem.Click += справочникиWordToolStripMenuItem_Click;
+            нагрузкаПоДисциплинамExcelToolStripMenuItem.Name = "нагрузкаПоДисциплинамExcelToolStripMenuItem";
+            нагрузкаПоДисциплинамExcelToolStripMenuItem.Size = new Size(258, 22);
+            нагрузкаПоДисциплинамExcelToolStripMenuItem.Text = "Нагрузка по дисциплинам (Excel)";
+            нагрузкаПоДисциплинамExcelToolStripMenuItem.Click += нагрузкаПоДисциплинамExcelToolStripMenuItem_Click;
             // 
             // MainForm
             // 
@@ -208,5 +216,6 @@
         private ToolStripMenuItem расписаниеЗанятийToolStripMenuItem;
         private ToolStripMenuItem отчётыToolStripMenuItem1;
         private ToolStripMenuItem справочникиWordToolStripMenuItem;
+        private ToolStripMenuItem нагрузкаПоДисциплинамExcelToolStripMenuItem;
     }
 }
