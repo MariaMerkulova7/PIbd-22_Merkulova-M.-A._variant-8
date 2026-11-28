@@ -110,8 +110,10 @@ namespace ScheduleSystem
             container.RegisterType<FormLessons>();
             container.RegisterType<DocReport>();
             container.RegisterType<TableReport>();
+            container.RegisterType<ChartReport>();
             container.RegisterType<FormDirectoryReport>();
             container.RegisterType<FormDisciplineReport>();
+            container.RegisterType<FormLessonChartReport>();
 
             return container;
         }
