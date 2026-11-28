@@ -41,7 +41,26 @@ namespace ScheduleSystem.Entities
         [Column("LessonType")]
         public LessonType LessonType { get; protected set; }
 
-        public static Lesson CreateOperation(int id, int audienceId, int teacherId, int disciplineId, int groupId, TimeSpan lessonTime, LessonType lessonType) =>
-            new() { Id = id, AudienceId = audienceId, TeacherId = teacherId, DisciplineId = disciplineId, GroupId = groupId, LessonDate = DateTime.Now, LessonTime = lessonTime, LessonType = lessonType };
+        public static Lesson CreateOperation(
+        int id,
+        int audienceId,
+        int teacherId,
+        int disciplineId,
+        int groupId,
+        DateTime lessonDate,
+        TimeSpan lessonTime,
+        LessonType lessonType) =>
+        new()
+        {
+            Id = id,
+            AudienceId = audienceId,
+            TeacherId = teacherId,
+            DisciplineId = disciplineId,
+            GroupId = groupId,
+            LessonDate = lessonDate,
+            LessonTime = lessonTime,
+            LessonType = lessonType
+        };
+
     }
 }

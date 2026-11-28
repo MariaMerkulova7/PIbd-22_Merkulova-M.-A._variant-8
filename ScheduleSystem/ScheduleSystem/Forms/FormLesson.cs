@@ -85,6 +85,7 @@ namespace ScheduleSystem.Forms
                     (int)comboBoxTeacher.SelectedValue!,
                     (int)comboBoxDiscipline.SelectedValue!,
                     (int)comboBoxGroup.SelectedValue!,
+                    dateTimePickerDate.Value.Date,  
                     dateTimePickerTime.Value.TimeOfDay,
                     lessonType);
 
